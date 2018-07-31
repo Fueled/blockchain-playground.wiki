@@ -2,3 +2,7 @@
 
 - [Ethereum](https://github.com/ethereum/wiki/wiki) 
 - [Infura](https://github.com/Fueled/blockchain-playground/wiki/Infura) 
+
+# Terminologies
+
+- [Gas](https://ethereum.stackexchange.com/questions/3/what-is-meant-by-the-term-gas)
