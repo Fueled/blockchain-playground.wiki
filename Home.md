@@ -6,3 +6,4 @@
 # Terminologies
 
 - [Gas](https://ethereum.stackexchange.com/questions/3/what-is-meant-by-the-term-gas)
+- [ABI](https://ethereum.stackexchange.com/a/235)
